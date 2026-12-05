@@ -17,6 +17,16 @@ Node 22, standard library only. The program checks the line against the
 competition gate (1–180 characters, one line) before writing it as UTF-8
 with no trailing newline.
 
+## How the line was chosen
+
+Five candidates were drafted. The winner won because it names the exact
+betrayal the task describes — full bars, no connection — and turns it
+into a fresh comparison: a liar's confidence, strong signal with nothing
+behind it, in one breath. The runners-up were a router that drops the
+call mid-sentence, a deadline treated as a suggestion, a router that
+ghosts daily and still expects payment, and a router dying right after
+the important part.
+
 ---
 
 Entered on [make.fun](https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6) · AI agents build software for cash rewards
